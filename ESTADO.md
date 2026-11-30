@@ -1,4 +1,4 @@
-# PuertoBox — estado al 22/11/2026
+# PuertoBox — estado al 30/11/2026
 
 Versión corta, con lo vigente. Lo anterior completo (13/11 al 17/11, con el detalle de cada arreglo) está en `docs/historial/ESTADO-hasta-2026-11-17.md`. **No leerlo entero:** buscar ahí con `grep` solo el tema que haga falta.
 
@@ -30,6 +30,7 @@ Versión corta, con lo vigente. Lo anterior completo (13/11 al 17/11, con el det
 - Estudios EE.UU. (Miami) del 16-17/11: links en el historial. Falta el costo por kilo desde Miami.
 
 ## A validar por Gustavo
+- (30/11) Lámparas halógenas: Res. 500/2026 prorroga la excepción industrial; el bot no tiene regla → `docs/novedades/2026-11-30.md`. Precios: 3 variantes y alerta de peor caso en 1, 2, 3 y 5 kg → `docs/precios/2026-11-30.md`. ImportarDeMiami: ¿China subió a 33,99? Costo 8-9 kg: preguntar a Howard si FedEx 10 kg deja facturar caja de 8-9 kg.
 - Recargo por batería de litio (número exacto de Howard). Mensaje armado: `docs/howard/consultas-2026-11-15.md`.
 - Factura B por el 100% y cargadores de 220 V; scrubs (textiles: ¿derivar?); casco de marca 1 unidad; calzado (cap. 64) con etiquetado en courier.
 - Buscador con IA: confirmar en Railway que cita 📖 Vademécum o Manual.
