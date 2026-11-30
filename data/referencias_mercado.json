@@ -1,8 +1,9 @@
 {
   "_meta": {
-    "actualizado": "2026-11-16",
+    "actualizado": "2026-11-30",
     "aviso": "Tarifas públicas de terceros, de referencia. Cambian seguido.",
-    "revision_2026_11_16": "Webs leídas: ImportarDeMiami, Aerobox, Del Mundo (sin cambios). MiamiGO bloquea la lectura (robots) e Instagram no se puede leer desde acá: quedan los datos anteriores. Nuevos: Argencargo, MBComex, Blue Mail (sin precio por kilo general publicado: no entran en la mediana)."
+    "revision_2026_11_16": "Webs leídas: ImportarDeMiami, Aerobox, Del Mundo (sin cambios). MiamiGO bloquea la lectura (robots) e Instagram no se puede leer desde acá: quedan los datos anteriores. Nuevos: Argencargo, MBComex, Blue Mail (sin precio por kilo general publicado: no entran en la mediana).",
+    "revision_2026_11_30": "Leídas: ImportarDeMiami, MiamiGO (ahora sí se pudo leer), Aerobox, Del Mundo, Argencargo, ImportBox (web), MBComex. Instagram no se puede leer desde acá: quedan los datos del 12/11. ImportarDeMiami cambió el formato de la página (ver su nota). Nuevos: BorderBox, Global Services Imports, Lemon's ARG; Arbox y Galeón no entran en la mediana (todo incluido / solo barco)."
   },
   "competencia": [
     {
@@ -12,15 +13,15 @@
       "usa_usd_kg": "19,99-29",
       "plazo_china": "12-20 días",
       "fuente": "https://importardemiami.com/tarifas/",
-      "verificado": "2026-11-16: sin cambios (30 normal, 21,99 promo cliente nuevo hasta 3 kg, 12-20 días)"
+      "verificado": "2026-11-30: la web ahora lista 17,99/19,99 (5-10 días), 21,99 (12/20 días) y 29,99/33,99 (14/20 días) sin rotular el origen; NO se sabe si China pasó de 30 a 33,99. Se deja el dato anterior (30): a validar mirando la web."
     },
     {
       "nombre": "MiamiGO (Rosario)",
       "china_usd_kg": 36,
       "usa_usd_kg": 26,
-      "nota": "Mínimo 0,5 kg, fracción 100 g, domicilio aparte",
+      "nota": "Mínimo 0,5 kg, fracción 100 g, domicilio aparte; más USD 5 de manejo y USD 8 de despachante por envío",
       "fuente": "https://www.miamigo.com.ar/tarifas/",
-      "verificado": "2026-11-16: no se pudo leer la web (bloquea robots); dato del 12/11"
+      "verificado": "2026-11-30: China 36 USD/kg y Miami 26 (a Rosario); sin cambios en el kilo."
     },
     {
       "nombre": "Casilla Mía",
@@ -40,7 +41,7 @@
       },
       "aereo_desde_usd_kg": 17,
       "fuente": "https://aerobox.com.ar/",
-      "verificado": "2026-11-16: web solo muestra barco (9,99 desde 5 kg; 5,50 desde 300 kg); aéreo sin precio publicado; dato aéreo del 12/11"
+      "verificado": "2026-11-30: web solo muestra barco (9,99 desde 5 kg; 5,50 desde 300 kg); aéreo sin precio publicado; dato aéreo del 12/11"
     },
     {
       "nombre": "Del Mundo Courier",
@@ -49,7 +50,7 @@
         "desde_300kg": 5.5
       },
       "fuente": "https://delmundocourier.com/",
-      "verificado": "2026-11-16: sin cambios (barco 9,99/kg desde 5 kg, 5,50 desde 300 kg, sin volumétrico)"
+      "verificado": "2026-11-30: web sin precio aéreo; barco (LowCost Shipping) 9,99/kg y 5,50 desde 300 kg según nota de prensa del 10/09"
     },
     {
       "nombre": "IEY Logistics (IG @ieylogistics)",
@@ -70,9 +71,11 @@
         "100-300kg": 15
       },
       "plazo_china": "7 días hábiles",
-      "nota": "mayorista",
+      "nota": "mayorista (Instagram). La web importboxargentina.com (guía del 14/10/2026) dice USD 18/kg en 5 días: no se pudo confirmar si es tarifa general.",
       "fuente": "Instagram, captura 2026-11-12",
-      "verificado": "2026-11-16: Instagram no se puede leer desde acá; dato del 12/11"
+      "verificado": "2026-11-16: Instagram no se puede leer desde acá; dato del 12/11",
+      "web_usd_kg": 18,
+      "web_fuente": "https://importboxargentina.com/como-importar-desde-china-a-argentina/"
     },
     {
       "nombre": "Magforce (IG @magforce_argentina)",
@@ -102,7 +105,7 @@
       },
       "nota": "Sin tarifa por kilo publicada: es el ejemplo de su calculadora (200 auriculares, 48 kg, aéreo). No entra en la mediana.",
       "fuente": "https://www.argencargo.com.ar/",
-      "verificado": "2026-11-16"
+      "verificado": "2026-11-30: sin cambios"
     },
     {
       "nombre": "MBComex (courier comercial)",
@@ -111,7 +114,7 @@
       "plazo": "15 días hábiles",
       "nota": "USD 20/kg válido desde 500 kg mensuales; no aclara origen ni si es aéreo. No entra en la mediana.",
       "fuente": "https://courier.mbcomex.com.ar/",
-      "verificado": "2026-11-16"
+      "verificado": "2026-11-30: sin cambios (USD 20/kg válido desde 500 kg mensuales, 15 días hábiles)"
     },
     {
       "nombre": "Blue Mail",
@@ -119,6 +122,61 @@
       "nota": "Depósito propio en Guangzhou, vuelos semanales; no publica precio por kilo (cotiza por calculadora/formulario).",
       "fuente": "https://bluemail.com.ar/courier-internacional",
       "verificado": "2026-11-16"
+    },
+    {
+      "nombre": "BorderBox",
+      "china_usd_kg": 23,
+      "usa_usd_kg": 20,
+      "nota": "Depósito en Yiwu; sin mínimo; volumétrico /5000; casillero y depósito gratis; entrega aparte (CABA USD 5, AMBA USD 8, PBA USD 10); impuestos aparte.",
+      "fuente": "https://www.borderbox.com.ar/tarifas",
+      "verificado": "2026-11-30"
+    },
+    {
+      "nombre": "Global Services Imports",
+      "china_usd_kg": {
+        "30kg+": 17
+      },
+      "plazo_china": "15 días",
+      "nota": "Aéreo USD 17/kg desde 30 kg (menos o más: consultar); incluye flete, nacionalización y entrega en depósito CABA; flete interno aparte.",
+      "fuente": "https://globalservicesimports.com.ar/",
+      "verificado": "2026-11-30"
+    },
+    {
+      "nombre": "Lemon's ARG",
+      "china_usd_kg": {
+        "1-9kg": 58,
+        "10-49kg": 55,
+        "50-99kg": 53,
+        "100kg+": 51
+      },
+      "plazo_china": "25 días hábiles (Express 10 días hábiles: 68/65/63/61)",
+      "nota": "Depósito Guangzhou; valores de referencia, sin tributos ni envío a domicilio. Mucho más caro que el resto.",
+      "fuente": "https://www.lemonsarg.com/",
+      "verificado": "2026-11-30"
+    },
+    {
+      "nombre": "Arbox Argentina",
+      "china_todo_incluido_usd_kg": {
+        "1-20kg": 60,
+        "21-50kg": 58,
+        "51-100kg": 55,
+        "100kg+": 53
+      },
+      "plazo_china": "7 días hábiles (web) / 10 días (depósitos)",
+      "nota": "Precio TODO INCLUIDO (flete + aduana + entrega CABA), redondeo a 0,5 kg; no comparable con el flete solo, no entra en la mediana.",
+      "fuente": "https://arboxargentina.com/",
+      "verificado": "2026-11-30"
+    },
+    {
+      "nombre": "Galeón Logistics",
+      "china_barco_usd_kg": {
+        "hasta_300kg": 9.99,
+        "300-1000kg": 5.5,
+        "mas_de_1000kg": 4
+      },
+      "nota": "Solo barco publicado; no entra en la mediana.",
+      "fuente": "https://galeon.com.ar/courier/",
+      "verificado": "2026-11-30"
     }
   ],
   "recargos_express_referencia": {
