@@ -1,7 +1,7 @@
 {
  "_meta": {
   "que": "Criterios de clasificación arancelaria de ARCA (Res. Gral. 1618 y sucesivas), por posición NCM. La descripción es un resumen: el texto oficial está en el anexo de cada norma.",
-  "actualizado": "2026-11-25"
+  "actualizado": "2026-12-02"
  },
  "normas": [
   {
@@ -69,6 +69,24 @@
    "anexo": "IF-2025-00596835-AFIP-DETNCA#SDGTLA",
    "fecha_anexo": "2025-02-26",
    "url": "https://www.cira.org.ar/wp-content/uploads/anexo_7314274_1.pdf"
+  },
+  {
+   "id": "RG 5522/2024",
+   "anexo": "IF-2024-01910273-AFIP-DVCOOA#DGADUA",
+   "fecha_anexo": "2024-07-03",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/400000-404999/401387/resgral5522.pdf"
+  },
+  {
+   "id": "RG 5597/2024",
+   "anexo": "IF-2024-03768909-AFIP-DETNCA#SDGTLA",
+   "fecha_anexo": "2024-11-01",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/405000-409999/406144/resgral5597.pdf"
+  },
+  {
+   "id": "RG 5618/2024",
+   "anexo": "IF-2024-04280919-AFIP-DETNCA#SDGTLA",
+   "fecha_anexo": "2024-12-04",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/405000-409999/407575/resg5618.pdf"
   }
  ],
  "criterios": [
@@ -1002,6 +1020,314 @@
    "criterio": "10/25",
    "expediente": "EX-2024-04096760",
    "norma": "RG 5654/2025"
+  },
+  {
+   "pos": "8517.14.31",
+   "desc": "Radioteléfono digital portátil 2G/3G/4G con PTT, GPS, batería de litio de 5.500 mAh y puerto USB",
+   "criterio": "71/24",
+   "expediente": "EX-2023-00927641",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "8806.94.00",
+   "desc": "Dron agrícola de 90 kg de peso máximo de despegue, ocho rotores, cámara, radares y equipo de pulverización de 40 l",
+   "criterio": "72/24",
+   "expediente": "EX-2023-01231388",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "8421.39.90",
+   "desc": "Filtro de aire para conectar a aparatos médicos de tratamiento respiratorio",
+   "criterio": "73/24",
+   "expediente": "EX-2023-01070006",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "8516.32.00",
+   "desc": "Cepillo electrotérmico para el cabello de 800 W, con soplador de aire caliente y resistencia",
+   "criterio": "74/24",
+   "expediente": "EX-2024-00217403",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "8215.20.00",
+   "desc": "Juego de camping con navaja multifunción de acero inoxidable en estuche plástico, con cuchara y tenedor extraíbles",
+   "criterio": "75/24",
+   "expediente": "EX-2022-01384783",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "7508.90.90",
+   "desc": "Placa de níquel de 1.200 mm recubierta con rutenio (0,25 %), para electrodos de celdas de electrólisis",
+   "criterio": "76/24",
+   "expediente": "EX-2023-01400682",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "8450.20.90",
+   "desc": "Lavarropas y secarropas de carga frontal de 14 kg, montados en un mismo gabinete",
+   "criterio": "77/24",
+   "expediente": "EX-2024-00983321",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "8541.41.22",
+   "desc": "Módulo de 44 LED en serie de 94 Vcc para retroiluminación de televisores",
+   "criterio": "78/24",
+   "expediente": "EX-2024-00500071",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "8528.59.00",
+   "desc": "Monitor LCD de 27\" con pantalla táctil y entradas de video, marco abierto, uso industrial o comercial",
+   "criterio": "79/24",
+   "expediente": "EX-2023-00280894",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "8302.30.00",
+   "desc": "Dispositivo de cierre para cinturón de seguridad de vehículo, con botón pulsador y sensor de hebilla",
+   "criterio": "80/24",
+   "expediente": "EX-2024-00775032",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "5603.94.10",
+   "desc": "Tela no tejida de poliéster de 983 g/m² en rollo, para elemento filtrante de aire",
+   "criterio": "81/24",
+   "expediente": "EX-2023-00994483",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "6114.30.00",
+   "desc": "Prenda superior de felpa de poliéster con capucha tipo unicornio y manoplas laterales",
+   "criterio": "82/24",
+   "expediente": "EX-2022-00465256",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "5603.94.10",
+   "desc": "Manufactura de tela no tejida de poliéster reforzada con malla metálica, para filtrado de aire",
+   "criterio": "83/24",
+   "expediente": "EX-2023-00994542",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "1212.99.90",
+   "desc": "Polvo de bambú en bolsón de 30 kg, aditivo alimenticio",
+   "criterio": "84/24",
+   "expediente": "EX-2023-01446316",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "9401.71.00",
+   "desc": "Sillón de exterior en L de tres módulos, armazón metálico, tejido imitación ratán y cojines de poliéster",
+   "criterio": "85/24",
+   "expediente": "EX-2023-02610715",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "3921.90.90",
+   "desc": "Lámina de polipropileno con recubrimiento termosensible, en rollo, para impresión en ecógrafos",
+   "criterio": "86/24",
+   "expediente": "EX-2024-00427961",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "9405.11.90",
+   "desc": "Luminaria de techo de LED de 6 W con altavoz y módulo de conexión inalámbrica",
+   "criterio": "87/24",
+   "expediente": "EX-2023-01231586",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "5407.61.00",
+   "desc": "Manufactura de tres capas textiles de poliéster y algodón, en rollo de 50 m, para capelladas de calzado",
+   "criterio": "88/24",
+   "expediente": "EX-2023-02159673",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "5601.21.90",
+   "desc": "Hisopo estéril de algodón con palillo de madera, en envase individual, para toma de muestras",
+   "criterio": "89/24",
+   "expediente": "EX-2024-00239051",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "3926.90.40",
+   "desc": "Hisopo estéril de espuma de poliuretano con palillo plástico, en envase individual, para toma de muestras",
+   "criterio": "90/24",
+   "expediente": "EX-2024-00460435",
+   "norma": "RG 5522/2024"
+  },
+  {
+   "pos": "8443.39.90",
+   "desc": "Impresora portátil de etiquetas por transferencia térmica, a pilas, con teclado y pantalla LCD",
+   "criterio": "136/24",
+   "expediente": "EX-2022-01296149",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "8418.30.00",
+   "desc": "Congelador horizontal portátil de 8 l, para -20 °C, control inalámbrico y conexión a 12/24 Vcc de vehículos",
+   "criterio": "137/24",
+   "expediente": "EX-2023-00106088",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "8418.30.00",
+   "desc": "Congelador horizontal portátil de 25 l, para -22 °C, controles táctiles y LCD, conexión a 12/24 Vcc de vehículos",
+   "criterio": "138/24",
+   "expediente": "EX-2023-01763232",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "8414.59.90",
+   "desc": "Ventilador monofásico de 220 Vca en carcasa metálica, uso industrial en condensadores y evaporadores",
+   "criterio": "139/24",
+   "expediente": "EX-2022-02392097",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "5407.30.00",
+   "desc": "Tejido de filamentos de aramida con resina y costuras de poliéster, rollo de 1,60 m, para chalecos antibalas",
+   "criterio": "140/24",
+   "expediente": "EX-2023-02150012",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "3925.90.10",
+   "desc": "Placa de poliestireno expandido con protuberancias para sujetar tuberías de calefacción por piso",
+   "criterio": "141/24",
+   "expediente": "EX-2024-01561794",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "9018.31.90",
+   "desc": "Cuerpo de jeringa de vidrio sin graduar, esterilizado, para la industria farmacéutica",
+   "criterio": "142/24",
+   "expediente": "EX-2024-01965725",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "0210.99.40",
+   "desc": "Hígado bovino liofilizado en trozos, en bolsas de 50 kg",
+   "criterio": "143/24",
+   "expediente": "EX-2023-00365376",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "3926.90.90",
+   "desc": "Cobertor cilíndrico de plástico multicapa con aislante de aluminio, para depósitos de agua",
+   "criterio": "144/24",
+   "expediente": "EX-2024-01247318",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "8471.30.12",
+   "desc": "Tableta de 358 g, pantalla táctil de 8\", cámaras, ranuras SD/SIM y conectividad inalámbrica",
+   "criterio": "145/24",
+   "expediente": "EX-2023-01231484",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "5907.00.00",
+   "desc": "Tejido de poliéster recubierto con microesferas de vidrio para efecto reflectivo, rollo de 140 cm",
+   "criterio": "147/24",
+   "expediente": "EX-2024-00974998",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "8518.22.00",
+   "desc": "Caja con dos altavoces y amplificador, panel de control, pantalla LCD, conectividad inalámbrica y entradas de audio",
+   "criterio": "148/24",
+   "expediente": "EX-2022-02334086",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "9027.50.90",
+   "desc": "Detector óptico de llamas IR/UV, salida 0-20 mA y comunicación RS485, para alarmas contra incendio",
+   "criterio": "149/24",
+   "expediente": "EX-2022-01296049",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "8705.40.00",
+   "desc": "Camión hormigonero de 1 m³, dos ejes, motor diésel de 29 kW, con pala cargadora articulada integrada",
+   "criterio": "150/24",
+   "expediente": "EX-2022-02076993",
+   "norma": "RG 5597/2024"
+  },
+  {
+   "pos": "5209.43.00",
+   "desc": "Tejido de algodón (96,6 %) con elastómeros (3,4 %), sarga, 327 g/m², hilados de distintos colores",
+   "criterio": "151/24",
+   "expediente": "EX-2024-02685149",
+   "norma": "RG 5618/2024"
+  },
+  {
+   "pos": "9027.50.90",
+   "desc": "Detector de llama por radiación ultravioleta, gabinete cilíndrico, -40 a 80 °C, para quemadores",
+   "criterio": "152/24",
+   "expediente": "EX-2024-02297540",
+   "norma": "RG 5618/2024"
+  },
+  {
+   "pos": "8481.90.90",
+   "desc": "Cuerpo de válvula esférica de fundición de hierro con bridas, sin esfera ni vástago",
+   "criterio": "153/24",
+   "expediente": "EX-2024-00388216",
+   "norma": "RG 5618/2024"
+  },
+  {
+   "pos": "6307.90.10",
+   "desc": "Manufactura tubular en rollo de tela no tejida de polietileno con indicador de esterilización, para envasado",
+   "criterio": "154/24",
+   "expediente": "EX-2024-00537781",
+   "norma": "RG 5618/2024"
+  },
+  {
+   "pos": "6307.90.90",
+   "desc": "Invernadero armable de tejido sintético con lámina interior aluminizada, cierres, varillas metálicas y esquineros plásticos",
+   "criterio": "155/24",
+   "expediente": "EX-2023-02545221",
+   "norma": "RG 5618/2024"
+  },
+  {
+   "pos": "4901.99.00",
+   "desc": "Libro de tapa blanda de 48 páginas con rompecabezas de 300 piezas de cartón incluido en caja adherida",
+   "criterio": "156/24",
+   "expediente": "EX-2023-01650529",
+   "norma": "RG 5618/2024"
+  },
+  {
+   "pos": "8523.51.90",
+   "desc": "Unidad de almacenamiento de estado sólido portátil de 1 TB, conector USB tipo C",
+   "criterio": "157/24",
+   "expediente": "EX-2024-01445160",
+   "norma": "RG 5618/2024"
+  },
+  {
+   "pos": "8517.62.59",
+   "desc": "Equipo de videoconferencia para redes cableadas, altavoces, cámara de 15,1 Mp y puertos de audio, video y datos",
+   "criterio": "158/24",
+   "expediente": "EX-2024-01953881",
+   "norma": "RG 5618/2024"
+  },
+  {
+   "pos": "8537.10.90",
+   "desc": "Interfaz hombre-máquina de 24 Vcc con pantalla táctil de 7\" y unidad de proceso de 256 MB, con software",
+   "criterio": "159/24",
+   "expediente": "EX-2022-01187725",
+   "norma": "RG 5618/2024"
+  },
+  {
+   "pos": "8517.62.72",
+   "desc": "Transceptor portátil en forma de bastón para lectura de etiquetas de proximidad, con pantalla y teclado",
+   "criterio": "160/24",
+   "expediente": "EX-2022-00287141",
+   "norma": "RG 5618/2024"
   }
  ]
 }
