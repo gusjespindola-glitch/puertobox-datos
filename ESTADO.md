@@ -1,6 +1,10 @@
-# PuertoBox — estado al 22/11/2026
+# PuertoBox — estado al 3/12/2026
 
 Versión corta, con lo vigente. Lo anterior completo (13/11 al 17/11, con el detalle de cada arreglo) está en `docs/historial/ESTADO-hasta-2026-11-17.md`. **No leerlo entero:** buscar ahí con `grep` solo el tema que haga falta.
+
+## ⚠️ URGENTE (3/12): el bot sin saldo en Anthropic
+- La revisión nocturna falla por "credit balance is too low" (informes del 18/11 al 26/11 y del 29/11 al 2/12; el 27 y 28 no hubo charlas). Sin saldo, el cliente solo recibe el mensaje de espera.
+- Falta (Gustavo): cargar saldo en platform.claude.com → Facturación, y contestar desde /charlas a los que quedaron esperando.
 
 ## Gasto (22/11, Gustavo: "se me está gastando todo el saldo y no me gusta")
 - **Saldo de Anthropic del bot:** se gastó en unos 2 días. Causas encontradas: (1) el clasificador de posiciones usa Sonnet y desde el 17/11 da hasta 14 vueltas (bibliografía + notas de capítulo obligatorias) reenviando todo sin caché: unos USD 0,30-0,50 por producto, no 0,05; (2) las pruebas del 15 al 17/11 (prueba completa, 10 autopruebas de links, intervenciones v1-v3, simulador) corrieron con la misma plata.
