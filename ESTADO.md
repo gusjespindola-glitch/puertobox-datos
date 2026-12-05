@@ -1,9 +1,9 @@
-# PuertoBox — estado al 4/12/2026
+# PuertoBox — estado al 5/12/2026
 
 Versión corta, con lo vigente. Lo anterior completo (13/11 al 17/11, con el detalle de cada arreglo) está en `docs/historial/ESTADO-hasta-2026-11-17.md`. **No leerlo entero:** buscar ahí con `grep` solo el tema que haga falta.
 
-## ⚠️ URGENTE (desde el 3/12, sigue el 4/12): el bot sin saldo en Anthropic
-- La revisión nocturna falla por "credit balance is too low" (informes del 18/11 al 26/11 y del 29/11 al 3/12; el 27 y 28 no hubo charlas). Sin saldo, el cliente solo recibe el mensaje de espera.
+## ⚠️ URGENTE (desde el 3/12, sigue el 5/12): el bot sin saldo en Anthropic
+- La revisión nocturna falla por "credit balance is too low" (informes del 18/11 al 26/11 y del 29/11 al 4/12; el 27 y 28 no hubo charlas). Sin saldo, el cliente solo recibe el mensaje de espera.
 - Falta (Gustavo): cargar saldo en platform.claude.com → Facturación, y contestar desde /charlas a los que quedaron esperando.
 
 ## Gasto (22/11, Gustavo: "se me está gastando todo el saldo y no me gusta")
