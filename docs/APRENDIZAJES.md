@@ -247,3 +247,4 @@ Memoria del proyecto. Cada vez que Gustavo decide o corrige algo, se anota acá 
 - 2/12/2026 (tarea criterios ARCA): RG 5522, 5597 y 5618/2024 cargadas desde Infoleg; el número de RG sale del nombre del archivo del anexo. Fila 146/24 salteada por expediente dudoso.
 - 3/12/2026 (mejora diaria): no hubo informe para corregir; el motivo es falta de saldo en Anthropic, que se repite en los informes desde el 18/11. Cuando el informe diga "credit balance is too low", avisar a Gustavo como urgente: el bot tampoco puede atender, no es solo la revisión.
 - 4/12/2026 (mejora diaria): el informe del 3/12 tampoco se pudo armar por falta de saldo en Anthropic; sin correcciones para aplicar. Avisado de nuevo a Gustavo como urgente.
+- 5/12/2026 (mejora diaria): el informe del 4/12 tampoco se pudo armar (sigue sin saldo en Anthropic); sin correcciones para aplicar. Avisado como urgente, junto con el vencimiento de Railway (~13/12).
