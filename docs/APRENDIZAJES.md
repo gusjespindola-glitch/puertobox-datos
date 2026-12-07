@@ -249,3 +249,4 @@ Memoria del proyecto. Cada vez que Gustavo decide o corrige algo, se anota acá 
 - 4/12/2026 (mejora diaria): el informe del 3/12 tampoco se pudo armar por falta de saldo en Anthropic; sin correcciones para aplicar. Avisado de nuevo a Gustavo como urgente.
 - 5/12/2026 (mejora diaria): el informe del 4/12 tampoco se pudo armar (sigue sin saldo en Anthropic); sin correcciones para aplicar. Avisado como urgente, junto con el vencimiento de Railway (~13/12).
 - 5/12/2026 (Gustavo: "apagá eso de la mejora del bot"): tarea programada "Mejora diaria del bot" apagada. No volver a prenderla sin que lo pida.
+- 7/12/2026 (Gustavo: "quiero apagar esta tarea. Que no se haga más"): tarea programada "Novedades y precios PuertoBox" apagada. No volver a prenderla sin que lo pida. Esa corrida dejó solo las novedades normativas (docs/novedades/2026-12-07.md); no se hizo la parte de precios ni se actualizó la competencia.

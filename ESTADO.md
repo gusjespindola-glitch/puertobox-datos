@@ -13,7 +13,7 @@ Versión corta, con lo vigente. Lo anterior completo (13/11 al 17/11, con el det
 - **Regla:** no correr pruebas con la IA real (prueba completa, simulador, autopruebas, subir `VERSION` de intervenciones o `VERSION_PRUEBA` de links) sin avisarle a Gustavo cuánto cuesta.
 
 ## Tareas programadas (consumen el saldo del chat de Claude)
-- Activas, todas con Sonnet desde el 22/11 (antes Opus; Gustavo: "dale"): **Criterios de clasificación ARCA** (miércoles 3:17; antes todos los días), **Novedades y precios** (lunes 6:59).
+- Activas, todas con Sonnet desde el 22/11 (antes Opus; Gustavo: "dale"): **Criterios de clasificación ARCA** (miércoles 3:17; antes todos los días), **Novedades y precios** (lunes 6:59; **apagada el 7/12 a pedido de Gustavo**).
 - Pausadas: **Mejora diaria del bot** (5/12, pedido de Gustavo) y **Reunión diaria del equipo** (22/11). Diseño en `docs/equipo/README.md`.
 - Criterios ARCA cargados: 177 de 14 normas (2/12). Llegué hasta RG 5522/5597/5618 de 2024 (criterios 71/24 a 160/24, salvo 146/24: expediente dudoso). Falta: RG 5636/2025 (161/24 a 170/24, anexo ilegible), 2024 antes de la RG 5522 y hacia atrás hasta 2017. Nada nuevo después de la RG 5901/2026.
 
