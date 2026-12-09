@@ -1,7 +1,7 @@
 {
  "_meta": {
   "que": "Criterios de clasificación arancelaria de ARCA (Res. Gral. 1618 y sucesivas), por posición NCM. La descripción es un resumen: el texto oficial está en el anexo de cada norma.",
-  "actualizado": "2026-12-02"
+  "actualizado": "2026-12-09"
  },
  "normas": [
   {
@@ -87,6 +87,18 @@
    "anexo": "IF-2024-04280919-AFIP-DETNCA#SDGTLA",
    "fecha_anexo": "2024-12-04",
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/405000-409999/407575/resg5618.pdf"
+  },
+  {
+   "id": "RG 5574/2024",
+   "anexo": "IF-2024-03140955-AFIP-DETNCA#SDGTLA",
+   "fecha_anexo": "2024-09-20",
+   "url": "https://www.cira.org.ar/wp-content/uploads/anexo_7212769_1.pdf"
+  },
+  {
+   "id": "RG 5511/2024",
+   "anexo": "IF-2024-01272837-AFIP-DVCOOA#DGADUA",
+   "fecha_anexo": "2024-05-16",
+   "url": "https://www.cira.org.ar/wp-content/uploads/anexo_7123456_1.pdf"
   }
  ],
  "criterios": [
@@ -1328,6 +1340,251 @@
    "criterio": "160/24",
    "expediente": "EX-2022-00287141",
    "norma": "RG 5618/2024"
+  },
+  {
+   "pos": "8414.59.90",
+   "desc": "Ventilador industrial trifásico (380/480 V, 8 A, 2.600 rpm) con cinco aspas de aluminio, para condensadores y evaporadores.",
+   "criterio": "106/24",
+   "expediente": "EX-2023-00086700",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "8421.39.90",
+   "desc": "Filtro de aire con elemento filtrante, para conectar a aparatos médicos respiratorios.",
+   "criterio": "107/24",
+   "expediente": "EX-2023-01069957",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "7204.10.00",
+   "desc": "Virutas de fundición de hierro tamizadas, en atmósfera de nitrógeno (envase plástico 500 g), muestras para ensayos de corrosión de lubricantes.",
+   "criterio": "108/24",
+   "expediente": "EX-2024-01326818",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "7326.90.90",
+   "desc": "Barra de acero sin alear de sección cuadrada con inserto de cobre, para electrodos de grafito en cubas electrolíticas.",
+   "criterio": "109/24",
+   "expediente": "EX-2023-02956481",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "5601.22.99",
+   "desc": "Hisopo estéril de guata de rayón sobre palillo plástico, en envase individual, para toma de muestras.",
+   "criterio": "110/24",
+   "expediente": "EX-2024-00499102",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "8421.99.99",
+   "desc": "Elemento filtrante de polipropileno (380 x 100 mm) para aparatos de filtrar líquidos.",
+   "criterio": "111/24",
+   "expediente": "EX-2024-00056545",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "8302.30.00",
+   "desc": "Cierre para cinturón de seguridad automotor: botón plástico, cable de acero y pieza metálica de fijación.",
+   "criterio": "112/24",
+   "expediente": "EX-2024-00774860",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "2106.90.90",
+   "desc": "Pared celular de levadura en polvo (bolsa 25 kg), para incorporar en alimento animal.",
+   "criterio": "113/24",
+   "expediente": "EX-2024-00447448",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "6203.43.00",
+   "desc": "Pantalón corto masculino de 90 % poliéster y 10 % elastómero, con velcro, cordón ajustable y bolsillo con cremallera.",
+   "criterio": "114/24",
+   "expediente": "EX-2024-00693381",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "9506.99.00",
+   "desc": "Juego para aire libre: aro plástico con red elástica, cinco patas, dos pelotas inflables, inflador y bolsa; venta minorista.",
+   "criterio": "115/24",
+   "expediente": "EX-2024-00952262",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "9018.39.99",
+   "desc": "Tubo plástico estéril de 5 ml con activador de coagulación y vacío, para extracción de sangre.",
+   "criterio": "116/24",
+   "expediente": "EX-2024-00405049",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "3926.90.90",
+   "desc": "Figuras autoadhesivas en relieve de polipropileno coloreado, sobre hoja de papel soporte.",
+   "criterio": "117/24",
+   "expediente": "EX-2023-00809111",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "8414.59.90",
+   "desc": "Ventilador industrial trifásico (380/480 V, 2,1 A, 2.060 rpm) con seis aspas y soporte tipo araña.",
+   "criterio": "118/24",
+   "expediente": "EX-2022-02391943",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "4202.99.00",
+   "desc": "Estuche plástico rígido rectangular (14 x 10 x 2 cm) con tapa batiente, para guardar artículos de pesca.",
+   "criterio": "119/24",
+   "expediente": "EX-2022-01610961",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "8418.30.00",
+   "desc": "Congelador horizontal portátil tipo cofre de 30 l (-20 a 10 °C), con batería, Bluetooth, USB y conexión vehicular 12/24 V y 220 V.",
+   "criterio": "120/24",
+   "expediente": "EX-2023-00105955",
+   "norma": "RG 5574/2024"
+  },
+  {
+   "pos": "8413.19.00",
+   "desc": "Bomba manual dosificadora de laboratorio (0,5 a 10 µl) con RFID.",
+   "criterio": "51/24",
+   "expediente": "EX-2023-00041699",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "3925.90.90",
+   "desc": "Dispensador de polipropileno para jabón en envases tipo pouch, fijable a la pared.",
+   "criterio": "52/24",
+   "expediente": "EX-2023-00025126",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "2005.80.00",
+   "desc": "Maíz dulce frito y salado, sabor queso (snack).",
+   "criterio": "53/24",
+   "expediente": "EX-2022-01045053",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "6404.19.00",
+   "desc": "Calzado tipo sandalia con suela de plástico y cierres de velcro.",
+   "criterio": "54/24",
+   "expediente": "EX-2022-02391549",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "3808.94.19",
+   "desc": "Desinfectante en aerosol a base de alcohol etílico, para cuchillas de cortapelo.",
+   "criterio": "55/24",
+   "expediente": "EX-2023-01055055",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "6406.90.20",
+   "desc": "Plantillas para calzado de espuma de polietileno.",
+   "criterio": "56/24",
+   "expediente": "EX-2024-00204991",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "3923.21.10",
+   "desc": "Bolsa de polietileno de alta densidad opaca con tira adhesiva, para correo.",
+   "criterio": "57/24",
+   "expediente": "EX-2024-00162906",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "8536.50.90",
+   "desc": "Detector de movimiento inalámbrico con sensor infrarrojo y transmisor de 433,95 MHz.",
+   "criterio": "58/24",
+   "expediente": "EX-2023-00657459",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "8516.80.10",
+   "desc": "Resistencia calentadora de 220 V y 1.500 W para aparatos domésticos.",
+   "criterio": "59/24",
+   "expediente": "EX-2022-02051364",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "2710.12.10",
+   "desc": "Mezcla de hidrocarburos (n-hexano y metilciclopentano mayoritarios).",
+   "criterio": "60/24",
+   "expediente": "EX-2022-00809360",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "6307.90.90",
+   "desc": "Artículo de tejido de punto en forma de campana, para partes superiores de calzado.",
+   "criterio": "61/24",
+   "expediente": "EX-2022-01363031",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "9506.99.00",
+   "desc": "Cama elástica de 306 cm de diámetro con red y escalera.",
+   "criterio": "62/24",
+   "expediente": "EX-2024-00952204",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "3925.90.90",
+   "desc": "Portarrollo dispensador de papel de plástico con cuchilla, para baños públicos.",
+   "criterio": "63/24",
+   "expediente": "EX-2022-02016692",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "8541.41.22",
+   "desc": "Módulo de LED para retroiluminación de televisores, 94 Vcc.",
+   "criterio": "64/24",
+   "expediente": "EX-2023-00042156",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "9027.90.99",
+   "desc": "Columna de cromatografía líquida HPLC rellena de sílice con octilsilano.",
+   "criterio": "65/24",
+   "expediente": "EX-2024-00238668",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "8302.30.00",
+   "desc": "Dispositivo de cierre para cinturones de seguridad de vehículos.",
+   "criterio": "66/24",
+   "expediente": "EX-2024-00774989",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "8479.89.99",
+   "desc": "Brete ganadero con sujeción mecánica e hidráulica de accionamiento manual.",
+   "criterio": "67/24",
+   "expediente": "EX-2022-02225923",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "8414.59.90",
+   "desc": "Ventilador radial monofásico de 1,8 A con aspas tipo jaula de ardilla.",
+   "criterio": "68/24",
+   "expediente": "EX-2022-02392178",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "8609.00.00",
+   "desc": "Contenedor metálico de 36 m3 para transporte ferroviario.",
+   "criterio": "69/24",
+   "expediente": "EX-2024-00758107",
+   "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "9401.80.00",
+   "desc": "Asiento plegable para niños con bandeja y cinturón de seguridad.",
+   "criterio": "70/24",
+   "expediente": "EX-2022-02099290",
+   "norma": "RG 5511/2024"
   }
  ]
 }
