@@ -15,7 +15,7 @@ Versión corta, con lo vigente. Lo anterior completo (13/11 al 17/11, con el det
 ## Tareas programadas (consumen el saldo del chat de Claude)
 - Activas, todas con Sonnet desde el 22/11 (antes Opus; Gustavo: "dale"): **Criterios de clasificación ARCA** (miércoles 3:17; antes todos los días), **Novedades y precios** (lunes 6:59).
 - Pausadas: **Mejora diaria del bot** (5/12, pedido de Gustavo) y **Reunión diaria del equipo** (22/11). Diseño en `docs/equipo/README.md`.
-- Criterios ARCA cargados: 177 de 14 normas (2/12). Llegué hasta RG 5522/5597/5618 de 2024 (criterios 71/24 a 160/24, salvo 146/24: expediente dudoso). Falta: RG 5636/2025 (161/24 a 170/24, anexo ilegible), 2024 antes de la RG 5522 y hacia atrás hasta 2017. Nada nuevo después de la RG 5901/2026.
+- Criterios ARCA cargados: 212 de 16 normas (9/12). Llegué hasta RG 5511/5522/5574/5597/5618 de 2024 (criterios 51/24 a 160/24, salvo 121-135/24 sin cargar y 146/24 dudoso). Falta: RG 5636/2025 (161/24 a 170/24, anexo ilegible), RG de 2024 con criterios 121 a 135 y anteriores al 51/24, y hacia atrás hasta 2017. Nada nuevo después de la RG 5901/2026.
 
 ## Bot de WhatsApp (andando)
 - Línea del bot **+54 9 221 682-6773**; Gustavo (avisos y WhatsApp Business) 221 698-2199.
