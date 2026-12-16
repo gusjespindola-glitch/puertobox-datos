@@ -1,7 +1,7 @@
 {
  "_meta": {
   "que": "Criterios de clasificación arancelaria de ARCA (Res. Gral. 1618 y sucesivas), por posición NCM. La descripción es un resumen: el texto oficial está en el anexo de cada norma.",
-  "actualizado": "2026-12-09"
+  "actualizado": "2026-12-16"
  },
  "normas": [
   {
@@ -99,6 +99,18 @@
    "anexo": "IF-2024-01272837-AFIP-DVCOOA#DGADUA",
    "fecha_anexo": "2024-05-16",
    "url": "https://www.cira.org.ar/wp-content/uploads/anexo_7123456_1.pdf"
+  },
+  {
+   "id": "RG 5542/2024",
+   "anexo": "IF-2024-02335701-AFIP-DVCOOA#DGADUA",
+   "fecha_anexo": "2024-08-05",
+   "url": "https://www.cira.org.ar/wp-content/uploads/anexo_7177750_1.pdf"
+  },
+  {
+   "id": "RG 5576/2024",
+   "anexo": "IF-2024-03195641-AFIP-DETNCA#SDGTLA",
+   "fecha_anexo": "2024-09-25",
+   "url": "https://www.cira.org.ar/wp-content/uploads/anexo_7213052_1.pdf"
   }
  ],
  "criterios": [
@@ -1585,6 +1597,202 @@
    "criterio": "70/24",
    "expediente": "EX-2022-02099290",
    "norma": "RG 5511/2024"
+  },
+  {
+   "pos": "3926.90.90",
+   "desc": "Recipiente cónico de polipropileno con luces LED intermitentes a pila, con pulsador, para expendio de pochoclo.",
+   "criterio": "91/24",
+   "expediente": "EX-2023-00317022",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "9506.91.00",
+   "desc": "Minitrampolín de ejercicio de unos 100 cm de diámetro, con 6 patas desmontables, 32 resortes y funda; soporta hasta 90 kg.",
+   "criterio": "92/24",
+   "expediente": "EX-2024-00952336",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "8421.39.90",
+   "desc": "Filtro de aire rectangular con elemento filtrante, para conectar a equipos médicos de tratamiento respiratorio.",
+   "criterio": "93/24",
+   "expediente": "EX-2023-01070049",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "5407.53.00",
+   "desc": "Tejido de poliéster: capa de filamentos texturizados de colores unida con adhesivo a una capa de fibras blancas; en rollo.",
+   "criterio": "94/24",
+   "expediente": "EX-2024-00775088",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "8501.10.29",
+   "desc": "Motor monofásico de corriente alterna con polo de sombra, 220-240 V, 10 W de salida.",
+   "criterio": "95/24",
+   "expediente": "EX-2023-00025188",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "9022.13.19",
+   "desc": "Equipo de rayos X odontológico para panorámicas o cefalometrías, con brazo giratorio, soporte de cabeza y control remoto.",
+   "criterio": "96/24",
+   "expediente": "EX-2022-02300586",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "6307.90.90",
+   "desc": "Organizador textil de red de poliéster con estructura de alambre, 4 compartimientos, 46x46x65 cm, con cierre y colgador.",
+   "criterio": "97/24",
+   "expediente": "EX-2024-00499188",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "8517.62.59",
+   "desc": "Placa de red para fibra óptica con dos puertos SFP+ de 10 Gbit/s, para interfaz PCI.",
+   "criterio": "98/24",
+   "expediente": "EX-2023-00453955",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "2938.90.90",
+   "desc": "Heterósidos de esteviol de Stevia rebaudiana en polvo, bolsas de 25 kg (53,2 % rebaudiósido A sobre 95,3 % de heterósidos totales).",
+   "criterio": "99/24",
+   "expediente": "EX-2022-01304062",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "3105.10.00",
+   "desc": "Abono foliar en polvo de algas (40 %) y dióxido de silicio (60 %), envase de 500 g.",
+   "criterio": "100/24",
+   "expediente": "EX-2023-01792458",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "8609.00.00",
+   "desc": "Contenedor para transporte aéreo de hasta tres animales, unos 3 x 1,5 x 2,2 m, estructura metálica, paredes de madera, piso antideslizante y puertas rampa.",
+   "criterio": "101/24",
+   "expediente": "EX-2023-02470264",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "3105.90.90",
+   "desc": "Abono foliar vegetal en polvo de algas molidas (~95 %) y ácido bórico (~5 %), envase de 25 kg.",
+   "criterio": "102/24",
+   "expediente": "EX-2023-01792693",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "5601.22.99",
+   "desc": "Hisopo estéril de 147 mm, con guata de rayón sobre palillo de aluminio, envase individual, para toma de muestras.",
+   "criterio": "103/24",
+   "expediente": "EX-2024-00460312",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "8509.40.10",
+   "desc": "Licuadora de 1.680 W, vaso plástico de 2,5 l, cuchilla de acero inoxidable y carcasa plástica.",
+   "criterio": "104/24",
+   "expediente": "EX-2024-01139601",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "8516.79.90",
+   "desc": "Aparato doméstico para cocinar waffles, 850 W, moldes antiadherentes, termostato y luces indicadoras.",
+   "criterio": "105/24",
+   "expediente": "EX-2022-02386891",
+   "norma": "RG 5542/2024"
+  },
+  {
+   "pos": "5407.52.10",
+   "desc": "Tejido plano teñido de poliéster texturado (88 %) y nailon texturado (12 %), tafetán, 200 g/m².",
+   "criterio": "121/24",
+   "expediente": "EX-2024-01158570",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "8414.59.90",
+   "desc": "Ventilador industrial trifásico 380/480 V, 4.000 rpm, cinco aspas, para condensadores y evaporadores.",
+   "criterio": "122/24",
+   "expediente": "EX-2022-02391984",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "3926.30.00",
+   "desc": "Guarnición de plástico EPDM-PP con refuerzo de aluminio para techo de automóvil, con tira adhesiva.",
+   "criterio": "123/24",
+   "expediente": "EX-2022-01362977",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "6201.40.00",
+   "desc": "Chaleco masculino acolchado largo hasta la cadera, con cremallera, de poliamida y poliéster con relleno de poliéster.",
+   "criterio": "124/24",
+   "expediente": "EX-2024-02259784",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "5907.00.00",
+   "desc": "Tejido de poliéster de 95 g/m² con microesferas de vidrio reflectivas, rollo de 140 cm.",
+   "criterio": "125/24",
+   "expediente": "EX-2024-00975030",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "8708.29.99",
+   "desc": "Elevalunas eléctrico con motorreductor para puertas de vehículos, con cable de acero y patín plástico.",
+   "criterio": "126/24",
+   "expediente": "EX-2022-02051393",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "8418.30.00",
+   "desc": "Congelador horizontal portátil tipo cofre de 45 l (-20 a 20 °C), con Bluetooth, conexión a 12/24 Vcc y convertidor a 220 Vca.",
+   "criterio": "127/24",
+   "expediente": "EX-2023-00106137",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "8528.59.00",
+   "desc": "Monitor LCD de 27\" (2560x1440) con reproductor de video, USB y displayport, soporte giratorio hasta 90°.",
+   "criterio": "130/24",
+   "expediente": "EX-2024-01097442",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "3920.51.00",
+   "desc": "Placa rectangular de acrílico no celular con ~70 % de hidróxido de aluminio, para construcción, mobiliario o decoración.",
+   "criterio": "131/24",
+   "expediente": "EX-2024-01301150",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "8528.59.00",
+   "desc": "Monitor LCD de 35\" (2560x1080) con altavoces, USB, LAN, HDMI y displayport.",
+   "criterio": "132/24",
+   "expediente": "EX-2024-01097314",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "3919.90.90",
+   "desc": "Lámina autoadhesiva transparente de poliéster con soporte blanco desechable, en rollo de más de 20 cm, para proteger pantallas.",
+   "criterio": "133/24",
+   "expediente": "EX-2024-00975092",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "9405.49.00",
+   "desc": "Lámpara de iluminación quirúrgica de 300 W con cabezal de fibra óptica tipo vincha, fuente de xenón y ruedas.",
+   "criterio": "134/24",
+   "expediente": "EX-2024-00264140",
+   "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "9403.20.90",
+   "desc": "Estantería metálica de cuatro estantes con cubierta de plástico transparente y cierre, con ruedas, usada como invernadero.",
+   "criterio": "135/24",
+   "expediente": "EX-2024-01023840",
+   "norma": "RG 5576/2024"
   }
  ]
 }
