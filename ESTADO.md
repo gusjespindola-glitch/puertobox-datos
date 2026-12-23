@@ -6,6 +6,12 @@ Versión corta, con lo vigente. Lo anterior completo (13/11 al 17/11, con el det
 - La revisión nocturna falla por "credit balance is too low" (informes del 18/11 al 26/11 y del 29/11 al 4/12; el 27 y 28 no hubo charlas). Sin saldo, el cliente solo recibe el mensaje de espera.
 - Falta (Gustavo): cargar saldo en platform.claude.com → Facturación, y contestar desde /charlas a los que quedaron esperando.
 
+## URGENTE (23/12): estado del bot y saldo
+- Railway: servicio puertobox-datos Online (trial vencido; falta pasar a Hobby para despliegues).
+- Anthropic: cargados USD 5 el 23/12. Límite mensual de gasto en USD 20 (se restablece el 1/1/2027). Gasto de nov.: USD 5,17 (el grueso fue Sonnet el 15-16/11, pruebas completas).
+- Charlas (Haiku): ver en 2-3 días si el gasto diario queda bajo el tope USD 0,40.
+- Pendiente de Gustavo: decidir si la gestión se cobra por envío o por pedido (multi-envío, PR #252).
+
 ## Gasto (22/11, Gustavo: "se me está gastando todo el saldo y no me gusta")
 - **Saldo de Anthropic del bot:** se gastó en unos 2 días. Causas encontradas: (1) el clasificador de posiciones usa Sonnet y desde el 17/11 da hasta 14 vueltas (bibliografía + notas de capítulo obligatorias) reenviando todo sin caché: unos USD 0,30-0,50 por producto, no 0,05; (2) las pruebas del 15 al 17/11 (prueba completa, 10 autopruebas de links, intervenciones v1-v3, simulador) corrieron con la misma plata.
 - **Arreglo (PR del 22/11):** `bot/gasto.js` mide lo que gasta cada llamada (tokens reales que devuelve la API, precios de la doc oficial) por día y por parte. Se ve al pie de **/pendientes** y en el resumen de las 9 ("Gasto de IA ayer"). **Tope diario** `GASTO_IA_TOPE_DIA` (USD 0,40 por defecto, se cambia en Railway): pasado el tope, las charlas siguen igual y lo demás (clasificador, archivos, links, revisiones) pasa a Haiku sin búsqueda web; llega un aviso por ntfy. El clasificador ahora marca caché en cada vuelta (lo reenviado se cobra al 5%).
