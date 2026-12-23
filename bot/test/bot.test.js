@@ -352,7 +352,8 @@ test('pedido de más de USD 3.000: se divide en envíos de hasta USD 3.000 y cad
   const { ejecutar } = require('../tools');
   const ctx = () => ({ store: crearStore(null), telefono: 'x', derivaciones: [] });
   const todo = await ejecutar('cotizar', { kg: 307, cantidad_cajas: 27, valor_factura_usd: 4160, die: 12.6, regimen: 'comercial', unidades: 10 , largo_cm: 10, ancho_cm: 10, alto_cm: 10 }, ctx());
-  assert.match(todo.aviso, /dividilo en 2 envíos de hasta USD 3000/);
+  assert.strictEqual(todo.envios.n, 2, "23/12: se reparte en 2 envíos");
+  assert.match(todo.texto_presupuesto, /se trae en 2 envíos/);
   const uno = await ejecutar('cotizar', { kg: 153.5, cantidad_cajas: 13, valor_factura_usd: 2080, die: 12.6, regimen: 'comercial', unidades: 10 , largo_cm: 10, ancho_cm: 10, alto_cm: 10 }, ctx());
   assert.ok(uno.total_puertobox_usd > 0 && !uno.aviso?.includes('tope'));
   const p = require('fs').readFileSync(require('path').join(__dirname, '..', 'prompt.md'), 'utf8');

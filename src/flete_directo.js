@@ -87,8 +87,8 @@ function estimarImpuestos({ valorFactura, flete, die, internos = 0, regimen = 'c
   };
 }
 
-/** Presupuesto estimado para el cliente (flete final = peso de balanza). */
-function presupuesto({ kg, largo, ancho, alto, cajas = 1, bultos = null, valorFactura, die = 0, internos = 0, regimen = 'comercial', conFranquicia = true }) {
+/** Presupuesto de UN envío (flete final = peso de balanza). */
+function presupuesto1({ kg, largo, ancho, alto, cajas = 1, bultos = null, valorFactura, die = 0, internos = 0, regimen = 'comercial', conFranquicia = true }) {
   const declarado = kgCobrable({ kg, largo, ancho, alto, cajas, bultos });
   const kgPres = Math.ceil(declarado * (1 + (M.tolerancia || 0)) - 1e-9);
   const flete = fleteVenta(kgPres);
@@ -105,6 +105,36 @@ function presupuesto({ kg, largo, ancho, alto, cajas = 1, bultos = null, valorFa
     impuestos_estimados_usd: imp,
     total_estimado_usd: r2(flete + handling + imp.total),
     margen_interno_usd: r2(flete + handling - fleteCosto(kgPres)),
+  };
+}
+
+/**
+ * Presupuesto del pedido entero. Si el valor pasa el tope por envío del courier (USD 3.000, negocio.json),
+ * se reparte en N envíos parejos: cada uno lleva su gestión y sus impuestos (23/12, Gustavo: multi-envío en el presupuesto).
+ */
+function presupuesto(args) {
+  const tope = require('../data/negocio.json').tope_por_envio_usd;
+  const n = args.valorFactura > tope ? Math.ceil(args.valorFactura / tope - 1e-9) : 1;
+  if (n <= 1) return presupuesto1(args);
+  const f = 1 / n;
+  const parte = presupuesto1({
+    ...args, valorFactura: args.valorFactura * f, kg: args.kg * f, cajas: (args.cajas || 1) * f,
+    bultos: Array.isArray(args.bultos) && args.bultos.length ? args.bultos.map((b) => ({ ...b, cantidad: b.cantidad * f })) : null,
+  });
+  const todos = Array.from({ length: n }, () => parte);
+  const suma = (k) => r2(todos.reduce((s, p) => s + p[k], 0));
+  const imp = {};
+  for (const k of ['cif', 'derechos_y_tasa', 'iva', 'internos', 'gasto_administrativo', 'total']) imp[k] = r2(todos.reduce((s, p) => s + p.impuestos_estimados_usd[k], 0));
+  const kgPres = suma('kg_presupuestado');
+  return {
+    kg_declarado_cobrable: suma('kg_declarado_cobrable'),
+    kg_presupuestado: kgPres,
+    flete_puertobox_usd: suma('flete_puertobox_usd'),
+    handling_puertobox_usd: suma('handling_puertobox_usd'),
+    impuestos_estimados_usd: imp,
+    total_estimado_usd: suma('total_estimado_usd'),
+    margen_interno_usd: suma('margen_interno_usd'),
+    envios: { n, valor_por_envio_usd: r2(args.valorFactura * f), kg_por_envio: r2(kgPres / n) },
   };
 }
 
