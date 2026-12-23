@@ -128,7 +128,7 @@ function ejecutar(nombre, input, ctx) {
     case 'cotizar': {
       // Controles antes de dar un precio: datos imposibles o pedidos que no se cotizan por acá.
       if (!(input.kg > 0) || !(input.valor_factura_usd > 0)) return { error: 'Faltan el peso o el valor (tienen que ser mayores a 0). Preguntáselos al cliente; no cotices.' };
-      if (input.valor_factura_usd > NEG.tope_por_envio_usd) return { aviso: `Supera el tope de USD ${NEG.tope_por_envio_usd} por envío: dividilo en ${Math.ceil(input.valor_factura_usd / NEG.tope_por_envio_usd)} envíos de hasta USD ${NEG.tope_por_envio_usd} (repartí el valor, los kilos y las cajas enteras lo más parejo posible) y llamá cotizar una vez por cada envío. Mostrá cada envío y el total.` };
+      // 23/12 (Gustavo): un pedido de más de USD 3.000 se cotiza igual, repartido en envíos (flete_directo.presupuesto); el texto avisa cuántos.
       // Sin todos los parámetros no hay presupuesto (Gustavo 15/11 17:59: "no podemos pasar presupuestos sin todos los parámetros";
       // un cliente de difusores recibió un presupuesto sin medidas de la caja).
       // Cajas de distintos tamaños (16/11): se normalizan los renglones y se reemplazan cantidad y medidas.
@@ -263,6 +263,7 @@ function ejecutar(nombre, input, ctx) {
         ...(recargoLitio ? [`Recargo por batería de litio: USD ${montos.recargo_litio}`] : []),
         ...(recargoCajas ? [`Recargo por cajas de más de ${sob.umbral_kg} kg: USD ${montos.recargo_cajas}`] : []),
         `Gestión: USD ${montos.gestion}`,
+        ...(r.envios ? [`Como el valor pasa de USD ${NEG.tope_por_envio_usd.toLocaleString("es-AR")}, se trae en ${r.envios.n} envíos de hasta USD ${NEG.tope_por_envio_usd.toLocaleString("es-AR")} cada uno (unos ${r.envios.kg_por_envio} kg cada uno). Cada envío lleva su gestión.`] : []),
         `*Total: USD ${montos.total}* · ${conMedidas && !cajaPesada ? 'precio cerrado' : 'se ajusta con la balanza'}`, '',
         `Impuestos estimados, aparte: USD ${montos.impuestos} (se pagan a la empresa de transporte)`,
         ...(montos.por_unidad ? [`*Cada ${input.producto_singular || 'unidad'} te queda en USD ${montos.por_unidad} en tu casa*`] : []), '',
@@ -291,6 +292,7 @@ function ejecutar(nombre, input, ctx) {
         ...(recargoCajas ? { recargo_cajas_usd: recargoCajas } : {}),
         ...(recargoLitio ? { recargo_litio_usd: recargoLitio } : {}),
         total_puertobox_usd: totalPB,
+        ...(r.envios ? { envios: r.envios } : {}),
         // Solo para el cotizador de Gustavo (ctx.manual): la ganancia nunca llega al bot ni al cliente.
         ...(ctx.manual ? { ganancia_estimada_usd: r.margen_interno_usd } : {}),
         // Para cuando el cliente pregunta "¿cuánto me sale el kilo?" o compara con la publicidad (que dice el kilo con la gestión incluida).

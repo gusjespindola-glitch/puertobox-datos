@@ -585,7 +585,7 @@ function cotizarAMano(q) {
   if (input.kg / input.cantidad_cajas > NEG.caja_max_kg) avisos.push(`Hay cajas de más de ${NEG.caja_max_kg} kg: es el máximo por bulto del courier, hay que dividirlas.`);
   if (r.recargo_litio_usd) avisos.push(`Batería de litio: recargo de carga peligrosa de USD ${r.recargo_litio_usd} (ya sumado). Pedir al proveedor la MSDS y el informe UN38.3.`);
   if (input.con_cuit_puertobox) avisos.push('Con CUIT de PuertoBox: gestión USD ' + r.handling_puertobox_usd + '. El envío dentro de Argentina va aparte y los impuestos los paga PuertoBox (cobrárselos al cliente antes de despachar).');
-  if ((input.valor_factura_usd || 0) > NEG.tope_por_envio_usd) avisos.push(`Supera USD ${NEG.tope_por_envio_usd} por envío: no entra como courier.`);
+  if (r.envios) avisos.push(`Pedido de más de USD ${NEG.tope_por_envio_usd}: se reparte en ${r.envios.n} envíos (${r.envios.kg_por_envio} kg cada uno). Cada envío lleva su gestión.`);
   return { ...r, aviso: undefined, avisos, peso_real_kg: input.kg || 0, peso_volumetrico_kg: vol, divisor_volumetrico: div, kg_por_caja: input.kg ? Math.round((input.kg / input.cantidad_cajas) * 100) / 100 : null, reglas: undefined };
 }
 

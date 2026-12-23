@@ -32,7 +32,7 @@ test('cotizar: frena datos imposibles y pedidos sobre el tope', () => {
   assert.ok(ejecutar('cotizar', { kg: 0, valor_factura_usd: 100, die: 20, regimen: 'comercial', unidades: 10 }, ctx).error);
   assert.ok(ejecutar('cotizar', { kg: 5, valor_factura_usd: 0, die: 20, regimen: 'comercial', unidades: 10 }, ctx).error);
   const grande = ejecutar('cotizar', { kg: 50, valor_factura_usd: 8000, die: 20, regimen: 'comercial', unidades: 10 , cantidad_cajas: 1, largo_cm: 10, ancho_cm: 10, alto_cm: 10 }, ctx);
-  assert.ok(grande.aviso && !grande.flete_puertobox_usd);
+  assert.ok(grande.envios && grande.envios.n === 3 && grande.flete_puertobox_usd > 0, "23/12: el pedido se reparte en envíos y se cotiza");
 });
 
 test('cotizar: el flete es firme solo con medidas y cajas de hasta 50 kg (máximo por bulto, Gustavo 15/11)', () => {
