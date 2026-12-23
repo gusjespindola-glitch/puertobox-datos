@@ -366,7 +366,7 @@ async function cotizar() {
     return;
   }
   const k = (l, v, hi) => `<div class="k${hi ? ' hi big' : ''}"><div class="l">${l}</div><div class="v">${v}</div></div>`;
-  $('c_pesos').innerHTML = k('Peso real', kgs(r.peso_real_kg)) + k('Peso volumétrico', r.peso_volumetrico_kg == null ? 'sin medidas' : kgs(r.peso_volumetrico_kg) + `<div class="l">L×A×H ÷ ${r.divisor_volumetrico} × cajas</div>`) + k('Kg cobrable', kgs(r.kg_presupuestado), true) + k('Kg por caja', r.kg_por_caja == null ? '—' : kgs(r.kg_por_caja)) + k('USD por kilo (con gestión)', usd(r.usd_por_kilo_con_gestion));
+  $('c_pesos').innerHTML = k('Peso real', kgs(r.peso_real_kg)) + k('Peso volumétrico', r.peso_volumetrico_kg == null ? 'sin medidas' : kgs(r.peso_volumetrico_kg) + `<div class="l">L×A×H ÷ ${r.divisor_volumetrico} × cajas</div>`) + k('Kg cobrable', kgs(r.kg_presupuestado), true) + k('Kg por caja', r.kg_por_caja == null ? '—' : kgs(r.kg_por_caja)) + k('USD por kilo (con gestión)', usd(r.usd_por_kilo_con_gestion)) + (r.ganancia_estimada_usd != null ? k('Tu ganancia estimada (solo vos, no va al cliente)', usd(r.ganancia_estimada_usd), true) : '');
   const filas = [['Flete China → domicilio', r.flete_puertobox_usd]];
   if (r.recargo_cajas_usd) filas.push(['Recargo cajas de más de 23 kg', r.recargo_cajas_usd]);
   if (r.recargo_litio_usd) filas.push(['Recargo batería de litio', r.recargo_litio_usd]);
