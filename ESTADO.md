@@ -11,6 +11,7 @@ Versión corta, con lo vigente. Lo anterior completo (13/11 al 17/11, con el det
 - Anthropic: cargados USD 5 el 23/12. Límite mensual de gasto en USD 20 (se restablece el 1/1/2027). Gasto de nov.: USD 5,17 (el grueso fue Sonnet el 15-16/11, pruebas completas).
 - Charlas (Haiku): ver en 2-3 días si el gasto diario queda bajo el tope USD 0,40.
 - Pendiente de Gustavo: decidir si la gestión se cobra por envío o por pedido (multi-envío, PR #252).
+- **Plan de gasto mínimo (23/12, aprobado por Gustavo; estudio en el chat):** (1) clasificador: hoy Sonnet; pasar a Haiku se hace con la variable `CLASIFICADOR_MODEL=claude-haiku-5-5` en Railway, solo después de revisar 2-3 charlas reales con Gustavo (cuesta). (2) tope diario `GASTO_IA_TOPE_DIA` bajar de 0,40 a 0,20 en Railway. (3) sin difusión masiva hasta que haya ventas que la justifiquen. (4) pauta: pausar una campaña que lleve 7 días sin venta confirmada.
 
 ## Gasto (22/11, Gustavo: "se me está gastando todo el saldo y no me gusta")
 - **Saldo de Anthropic del bot:** se gastó en unos 2 días. Causas encontradas: (1) el clasificador de posiciones usa Sonnet y desde el 17/11 da hasta 14 vueltas (bibliografía + notas de capítulo obligatorias) reenviando todo sin caché: unos USD 0,30-0,50 por producto, no 0,05; (2) las pruebas del 15 al 17/11 (prueba completa, 10 autopruebas de links, intervenciones v1-v3, simulador) corrieron con la misma plata.
