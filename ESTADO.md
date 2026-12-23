@@ -41,6 +41,7 @@ Versión corta, con lo vigente. Lo anterior completo (13/11 al 17/11, con el det
 - Archivar posteos viejos con precios anteriores (Facebook/Instagram).
 
 ## Pendientes
+0. 23/12: PR `ganancia-cotizador` (ganancia en el cotizador, solo Gustavo). Railway en trial vencido: el deploy no sale hasta pasar a Hobby. Decidir si la ganancia resta la pasarela 3%.
 1. Railway a Hobby antes del 13/12.
 2. Reel con precio viejo antes del 23/11.
 3. Mirar en /pendientes el gasto real de IA de los próximos días y ajustar el tope si hace falta.

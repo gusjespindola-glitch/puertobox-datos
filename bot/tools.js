@@ -291,6 +291,8 @@ function ejecutar(nombre, input, ctx) {
         ...(recargoCajas ? { recargo_cajas_usd: recargoCajas } : {}),
         ...(recargoLitio ? { recargo_litio_usd: recargoLitio } : {}),
         total_puertobox_usd: totalPB,
+        // Solo para el cotizador de Gustavo (ctx.manual): la ganancia nunca llega al bot ni al cliente.
+        ...(ctx.manual ? { ganancia_estimada_usd: r.margen_interno_usd } : {}),
         // Para cuando el cliente pregunta "¿cuánto me sale el kilo?" o compara con la publicidad (que dice el kilo con la gestión incluida).
         usd_por_kilo_con_gestion: Math.round((totalPB / r.kg_presupuestado) * 100) / 100,
         reglas: `El flete es PRECIO CERRADO: se respeta aunque la caja llegue hasta ${NEG.precio_cerrado_hasta_pct}% más pesada o grande; si supera eso, se ajusta con foto de la balanza. Se suma la gestión por envío (${NEG.gestion_texto}), ya incluida en total_puertobox_usd. El cliente le paga a PuertoBox SOLO total_puertobox_usd (flete + gestión); los impuestos son un estimado aparte que cobra el courier: nunca los sumes al total de PuertoBox. Nunca digas que si pesa menos paga menos. No le muestres el margen. Si aplica_volumetrico es true, poné linea_volumetrico tal cual en el presupuesto (16/11, Gustavo). Flete + handling se pagan al pesarse, antes de que salga. El envío de la fábrica al depósito en ${NEG.deposito_china} NO está incluido: lo paga el cliente (ideal: que lo incluya el proveedor; si lo paga PuertoBox, se suma aparte a lo que cueste). Impuestos y gasto administrativo son ESTIMADOS y se pagan directo a la empresa de transporte cuando entrega el paquete (decí "la empresa de transporte"; puede ser DHL, UPS o FedEx, no nombres una salvo que pregunten).`,
