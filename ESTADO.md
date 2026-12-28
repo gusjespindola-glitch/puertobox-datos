@@ -48,6 +48,7 @@ Versión corta, con lo vigente. Lo anterior completo (13/11 al 17/11, con el det
 - Archivar posteos viejos con precios anteriores (Facebook/Instagram).
 
 ## Pendientes
+00. 28/12 (tarea semanal, PR `novedades-precios-2026-12-28`): bajar el Arancel Integrado nuevo de ARCA (actualizado al 27/12; el repo tiene el del 12/11). Decreto 1497/2026 suprime el INAL (alimentos pasan al SENASA): cambiar "INAL" en `ncm/intervenciones.json` y `bot/prompt.md` cuando salga la reglamentación (a validar por Gustavo). Informe de precios `docs/precios/2026-12-28.md`: Variantes A/B/C para elegir; en 0,5 a 5 kg el peor caso gana menos de USD 10. 3 tests fallan desde antes en main (PDF/foto/Excel del cliente, y otros: revisar).
 0. 23/12: PR `ganancia-cotizador` (ganancia en el cotizador, solo Gustavo). Railway en trial vencido: el deploy no sale hasta pasar a Hobby. Decidir si la ganancia resta la pasarela 3%.
 1. Railway a Hobby antes del 13/12.
 2. Reel con precio viejo antes del 23/11.
