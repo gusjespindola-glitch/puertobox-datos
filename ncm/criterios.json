@@ -1,7 +1,7 @@
 {
  "_meta": {
   "que": "Criterios de clasificación arancelaria de ARCA (Res. Gral. 1618 y sucesivas), por posición NCM. La descripción es un resumen: el texto oficial está en el anexo de cada norma.",
-  "actualizado": "2026-12-16"
+  "actualizado": "2026-12-30"
  },
  "normas": [
   {
@@ -111,6 +111,12 @@
    "anexo": "IF-2024-03195641-AFIP-DETNCA#SDGTLA",
    "fecha_anexo": "2024-09-25",
    "url": "https://www.cira.org.ar/wp-content/uploads/anexo_7213052_1.pdf"
+  },
+  {
+   "id": "RG 5497/2024",
+   "anexo": "IF-2024-00823897-AFIP-DVCOOA#DGADUA",
+   "fecha_anexo": "2024-04-08",
+   "url": "https://www.cira.org.ar/wp-content/uploads/anexo_7097601_1.pdf"
   }
  ],
  "criterios": [
@@ -1793,6 +1799,139 @@
    "criterio": "135/24",
    "expediente": "EX-2024-01023840",
    "norma": "RG 5576/2024"
+  },
+  {
+   "pos": "9506.99.00",
+   "desc": "Cama elástica de 305 cm de diámetro, 46 kg, carga máx. 150 kg, con red de seguridad y escalera; con accesorios de armado.",
+   "criterio": "31/24",
+   "expediente": "EX-2023-02552431",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8518.21.00",
+   "desc": "Altavoz inalámbrico Bluetooth de 4,2 W con batería de litio-polímero y carga USB-C; incluye cable de red.",
+   "criterio": "32/24",
+   "expediente": "EX-2021-00921664",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8708.22.00",
+   "desc": "Vidrio blindado multilaminado de 19,7 mm para ventana fija lateral delantera de vehículo.",
+   "criterio": "33/24",
+   "expediente": "EX-2023-02108791",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "7020.00.90",
+   "desc": "Mampara de ducha en L de 1000 mm, vidrio templado con perfiles de aluminio, desarmada.",
+   "criterio": "34/24",
+   "expediente": "EX-2023-00641894",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8516.60.00",
+   "desc": "Anafe vitrocerámico de dos zonas (1100 W y 1700 W) con control táctil de nueve niveles.",
+   "criterio": "35/24",
+   "expediente": "EX-2022-01187382",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8421.39.90",
+   "desc": "Aparato para filtrar y deshumidificar aire, usado en equipos médicos respiratorios.",
+   "criterio": "36/24",
+   "expediente": "EX-2023-00316533",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8426.41.90",
+   "desc": "Carretilla grúa autopropulsada sobre neumáticos, 45 t, motor diésel, para manipular contenedores.",
+   "criterio": "37/24",
+   "expediente": "EX-2021-00141251",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8518.30.00",
+   "desc": "Auriculares con micrófono, alámbricos e inalámbricos (Bluetooth 5.3), con batería y carga USB-C.",
+   "criterio": "38/24",
+   "expediente": "EX-2023-01609082",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8519.81.90",
+   "desc": "Reproductor de audio con auriculares de conducción ósea, IP68, 16 GB, batería de litio y carga magnética.",
+   "criterio": "39/24",
+   "expediente": "EX-2021-01194899",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8708.22.00",
+   "desc": "Vidrio blindado multilaminado de 19,7 mm para luneta trasera con calefacción eléctrica.",
+   "criterio": "40/24",
+   "expediente": "EX-2023-02108898",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "2106.90.90",
+   "desc": "Arroz fermentado con Monascus purpureus, pasteurizado y molido, en tambor de 25 kg, para suplementos.",
+   "criterio": "41/24",
+   "expediente": "EX-2021-01251703",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "9619.00.00",
+   "desc": "Compresas absorbentes desechables de celulosa y poliacrilato, para pañales reutilizables.",
+   "criterio": "42/24",
+   "expediente": "EX-2022-02099776",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8414.59.90",
+   "desc": "Ventilador axial trifásico de 1770 W y 850 rpm, cinco aspas, carcasa metálica cuadrada con rejilla.",
+   "criterio": "43/24",
+   "expediente": "EX-2024-00177166",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8414.59.90",
+   "desc": "Ventilador axial de 12 Vcc para instalar en el frente del radiador de automóviles, con soporte plástico.",
+   "criterio": "44/24",
+   "expediente": "EX-2023-03190649",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "2308.00.00",
+   "desc": "Cáscaras de girasol molidas y tratadas térmicamente, en pellets, a granel.",
+   "criterio": "45/24",
+   "expediente": "EX-2023-00542461",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "3926.90.90",
+   "desc": "Funda de poliuretano para teléfono celular, cubre la parte posterior y los laterales.",
+   "criterio": "46/24",
+   "expediente": "EX-2024-00109326",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "2308.00.00",
+   "desc": "Bloque de orujo de frutas (95 %) con carbón activado, de unos 25×15×10 cm, usado como combustible sólido.",
+   "criterio": "47/24",
+   "expediente": "EX-2022-01165648",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "4201.00.90",
+   "desc": "Correa retráctil para mascotas de 5 m, cinta de poliéster, mosquetón y freno de accionamiento manual.",
+   "criterio": "49/24",
+   "expediente": "EX-2023-02810847",
+   "norma": "RG 5497/2024"
+  },
+  {
+   "pos": "8542.31.90",
+   "desc": "Chip de seis contactos (ISO 7816) con procesador, RAM de 16 KB y reloj, en tiras, para tarjetas bancarias.",
+   "criterio": "50/24",
+   "expediente": "EX-2021-00442855",
+   "norma": "RG 5497/2024"
   }
  ]
 }
